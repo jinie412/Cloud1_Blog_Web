@@ -1,4 +1,3 @@
-// routes/s3Routes.js
 const express = require("express");
 const router = express.Router();
 const { uploadFileToS3 } = require("../services/s3");
