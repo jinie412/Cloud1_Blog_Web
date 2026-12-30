@@ -165,10 +165,10 @@ development, configure a profile or standard AWS environment variables.
 
 ## Contributors
 
-| Name | Student ID |
-| --- | --- |
-| Phạm Khánh Hân | 22120091 |
-| Lê Bảo Hồng Hạnh | 22120094 |
+| Name |
+| --- | 
+| Phạm Khánh Hân | 
+| Lê Bảo Hồng Hạnh |
 
 ## Acknowledgment
 
